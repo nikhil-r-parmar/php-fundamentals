@@ -7,7 +7,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculator</title>
-    body {
+    <style>
+        body {
             margin: 0;
             min-height: 100vh;
             display: grid;
@@ -36,16 +37,34 @@
             color: white;
             cursor: pointer;
         }
+    </style>
 </head>
 <body>
-    <div id="card">
+    <div class="card">
         <form method="post">
-            <label for="firstNo">
-                <input type="firs">
-            </label>
+            <input type="number" name="firstNo" placeholder="Enter first number" required>
+            <input type="number" name="secondNo" placeholder="Enter second number" required> 
+
+            <button type="submit" name="add">Add (+)</button>
+            <button type="submit" name="subtract">Subtract (-)</button>
+            <button type="submit" name="multiply">Multiply (*)</button>
+            <button type="submit" name="divide">Divide (/)</button>
         </form>
     </div>
     <?php 
+        $sum = "";
+        $sub = "";
+        $mult = "";
+        $div = "";
+
+        if($_POST) {
+
+            if(isset($_POST["add"])) {
+                $sum = $_POST["firstNo"] + $_POST["secondNo"];
+                echo "<p><b>Addition: $sum</b></p>";
+            }
+
+        }
 
     ?>
 </body>

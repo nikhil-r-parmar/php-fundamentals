@@ -59,9 +59,22 @@
 
         if($_POST) {
 
-            if(isset($_POST["add"])) {
+            if (isset($_POST["add"])) {
                 $sum = $_POST["firstNo"] + $_POST["secondNo"];
                 echo "<p><b>Addition: $sum</b></p>";
+
+            } else if (isset($_POST["subtract"])) {
+                $sub = $_POST["firstNo"] - $_POST["secondNo"];
+                echo "<p><b>Subtraction: $sub</b></p>";
+
+            } else if (isset($_POST["multiply"])) {
+                $mult = $_POST["firstNo"] * $_POST["secondNo"];
+                echo "<p><b>Multiplication: $mult</b></p>";
+
+            } else {
+                $div = $_POST["firstNo"] / $_POST["secondNo"];
+                echo "<p><b>Division: $div</b></p>";
+
             }
 
         }

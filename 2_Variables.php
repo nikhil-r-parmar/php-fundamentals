@@ -1,5 +1,5 @@
 
-<!-- Write a PHP program to print Age, name, course -->
+<!-- Write a PHP program to print Age, name, course using varibales. -->
 
 <!DOCTYPE html>
 <html lang="en">

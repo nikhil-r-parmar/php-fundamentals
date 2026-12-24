@@ -41,7 +41,7 @@
 </head>
 <body>
 
-    <div id="card">
+    <div class="card">
         <h1>Subtraction</h1>
         <form method="post">
             <label for="firstNo">

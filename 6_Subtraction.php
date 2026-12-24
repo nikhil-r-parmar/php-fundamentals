@@ -45,10 +45,10 @@
         <h1>Subtraction</h1>
         <form method="post">
             <label for="firstNo">
-                <input type="firstNo" name="firstNo" placeholder="Enter first number" required> 
+                <input type="number" name="firstNo" placeholder="Enter first number" required> 
             </label><br><br>
             <label for="secondNo">
-                <input type="secondNo" name="secondNo" placeholder="Enter second number" required> 
+                <input type="snumber" name="secondNo" placeholder="Enter second number" required> 
             </label><br><br>
             <button type="submit">Subtract</button>
         </form>
